@@ -27,7 +27,4 @@ function draw() {
     imgBox.style.width = size + "px";
     background(level * 255, 50, 150);
   }
-  fill(255);
-  textAlign(CENTER);
-  text("Click anywhere to play", width / 2, height / 2);
 }
